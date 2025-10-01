@@ -1,0 +1,27 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+.main {
+    display: flex;
+    margin: 20px;
+    padding: 20px;
+    text-align: center;
+
+}
+
+.list {
+    display: flex;
+    flex-direction: row-reverse;
+    align-content: flex-end;
+    flex-wrap: wrap-reverse;
+    row-gap: 50px;
+}
+
+.list>div {
+    margin: 10px;
+    text-align: center;
+    line-height: 35px;
+    font-size: 25px;
+    width: 2/3;
+}
